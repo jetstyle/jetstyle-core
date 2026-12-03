@@ -7,7 +7,8 @@
   "scripts": {
     "build": "tsc",
     "build:watch": "tsc -w",
-    "lint": "eslint src/**.ts"
+    "lint": "eslint src/**.ts",
+    "test": "vitest run"
   },
   "author": "",
   "license": "ISC",
@@ -15,7 +16,8 @@
     "@jetstyle/eslint-config": "^1.0.0",
     "@jetstyle/typescript-config": "^1.0.0",
     "eslint": "^8.57.0",
-    "typescript": "^5.3.3"
+    "typescript": "^5.3.3",
+    "vitest": "^1.6.0"
   },
   "dependencies": {
     "@hono/zod-openapi": "^0.14.7",
