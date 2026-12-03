@@ -75,7 +75,8 @@ export async function crudList<T>(
   customOrderBy?: any
 ): Promise<TListResp<T>> {
   const sortOp = query.sortdir === 'asc' ? asc : desc
-  const sortProp = table[query.sortby]
+  // sortby offers columns not every table has (e.g. price); a missing one renders `order by  asc`
+  const sortProp = table[query.sortby] ?? table.id
 
   if (query.tenant) {
     if (customWhere) {
